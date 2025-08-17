@@ -1,0 +1,15 @@
+# SBT
+target/
+project/target/
+.metals/
+.bloop/
+
+# IDE
+.idea/
+*.iml
+
+# Данные
+data/output/dashboard/
+data/output/raw_vacancies/
+data/output/reports/
+data/output/transformed_data/
